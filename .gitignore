@@ -1,0 +1,10 @@
+# Trained models and checkpoints (too large for GitHub)
+*.keras
+*.h5
+model_checkpoints/
+
+# The dataset is licensed and must not be redistributed
+data/
+
+.ipynb_checkpoints/
+__pycache__/
