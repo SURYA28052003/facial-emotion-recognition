@@ -23,7 +23,7 @@ Precision, recall and F1 are weighted averages. Raw numbers: [`results/model_res
 
 ![ResNet50 confusion matrix](images/resnet50_confusion_matrix.png)
 
-Training curves, ROC curves and sample predictions for every model are in the notebook outputs.
+Training curves, confusion matrices and ROC curves for every model are in the notebook outputs. Sample images and predictions have been removed from the outputs because they show people from the licensed dataset.
 
 ## Dataset
 
